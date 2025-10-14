@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p001",
+    "name": "فلتر زيت",
+    "brand": "Generic",
+    "car_models": [
+      "Peugeot 208",
+      "Renault Clio"
+    ],
+    "category": "فلتر",
+    "price": "1200 دج",
+    "image": "https://via.placeholder.com/640x420?text=فلتر+زيت",
+    "description": "فلتر زيت عالي الجودة يضمن حماية للمحرك وعمر أطول."
+  },
+  {
+    "id": "p002",
+    "name": "بطارية 12V 60Ah",
+    "brand": "Exide",
+    "car_models": [
+      "جميع السيارات"
+    ],
+    "category": "بطارية",
+    "price": "14500 دج",
+    "image": "https://via.placeholder.com/640x420?text=بطارية+12V+60Ah",
+    "description": "بطارية قوية الأداء تناسب جميع أنواع السيارات."
+  },
+  {
+    "id": "p003",
+    "name": "شمعات احتراق",
+    "brand": "NGK",
+    "car_models": [
+      "Renault",
+      "Dacia"
+    ],
+    "category": "شمعات",
+    "price": "800 دج",
+    "image": "https://via.placeholder.com/640x420?text=شمعات",
+    "description": "شمعات إشعال أصلية توفر استهلاك الوقود وتحافظ على الأداء."
+  },
+  {
+    "id": "p004",
+    "name": "مصباح أمامي",
+    "brand": "PHILIPS",
+    "car_models": [
+      "Hyundai i10",
+      "Kia Picanto"
+    ],
+    "category": "إضاءة",
+    "price": "9500 دج",
+    "image": "https://via.placeholder.com/640x420?text=مصباح+أمامي",
+    "description": "مصباح أمامي بجودة عالية وإضاءة قوية."
+  },
+  {
+    "id": "p005",
+    "name": "تيل فرامل أمامي",
+    "brand": "ATE",
+    "car_models": [
+      "Peugeot",
+      "Citroën"
+    ],
+    "category": "فرامل",
+    "price": "3000 دج",
+    "image": "https://via.placeholder.com/640x420?text=تيل+فرامل",
+    "description": "تيل فرامل أصلي يضمن سلامتك ويقلل من تآكل الأقراص."
+  }
+]
